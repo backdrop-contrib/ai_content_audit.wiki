@@ -1,5 +1,3 @@
-## AI Content Audit
-
 Review published pages for redundant, outdated, or trivial content. Find exact duplicates and prioritize pages for review using age and optional traffic data. Administrators approve proposed changes before the module applies them.
 
 ## Requirements
